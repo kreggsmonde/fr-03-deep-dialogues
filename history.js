@@ -332,6 +332,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.72,
     "video_file": "podcast_ep37_20261121_074810.mp4",
     "platform": "Facebook"
+  },
+  {
+    "episode": 38,
+    "topic": "La Symphonie Intérieure : Orchestrer ses Émotions pour une Harmonie Durable",
+    "date": "2026-11-22T07:45:37.625223",
+    "duration_sec": 1173.24,
+    "duration_min": 19.55,
+    "video_file": "podcast_ep38_20261122_073401.mp4",
+    "platform": "Facebook, YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
