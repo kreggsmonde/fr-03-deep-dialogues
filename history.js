@@ -341,6 +341,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.55,
     "video_file": "podcast_ep38_20261122_073401.mp4",
     "platform": "Facebook, YouTube"
+  },
+  {
+    "episode": 39,
+    "topic": "L'Art de Cultiver la Paix Intérieure : Ancrer sa Sérénité face aux Tempêtes de la Vie",
+    "date": "2026-11-23T08:39:49.026701",
+    "duration_sec": 1227.96,
+    "duration_min": 20.47,
+    "video_file": "podcast_ep39_20261123_082104.mp4",
+    "platform": "Facebook"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
