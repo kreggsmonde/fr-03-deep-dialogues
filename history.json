@@ -349,5 +349,14 @@
     "duration_min": 20.47,
     "video_file": "podcast_ep39_20261123_082104.mp4",
     "platform": "Facebook"
+  },
+  {
+    "episode": 40,
+    "topic": "L'Art de Décrypter le Langage Corporel : Lire Entre les Lignes pour une Compréhension Humaine Profonde",
+    "date": "2026-11-24T10:49:35.007236",
+    "duration_sec": 1212.74,
+    "duration_min": 20.21,
+    "video_file": "podcast_ep40_20261124_103023.mp4",
+    "platform": "Facebook, YouTube"
   }
 ]
