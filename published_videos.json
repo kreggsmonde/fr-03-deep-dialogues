@@ -358,5 +358,14 @@
     "duration_min": 20.21,
     "video_file": "podcast_ep40_20261124_103023.mp4",
     "platform": "Facebook, YouTube"
+  },
+  {
+    "episode": 41,
+    "topic": "L'Art de la Concordance Intérieure : Aligner Pensées, Mots et Actions pour une Vie Authentique",
+    "date": "2026-11-25T09:38:00.009526",
+    "duration_sec": 1194.6,
+    "duration_min": 19.91,
+    "video_file": "podcast_ep41_20261125_091858.mp4",
+    "platform": "Facebook"
   }
 ]
