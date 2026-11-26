@@ -368,6 +368,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.91,
     "video_file": "podcast_ep41_20261125_091858.mp4",
     "platform": "Facebook"
+  },
+  {
+    "episode": 42,
+    "topic": "L'Architecture Invisible : Comment Bâtir Votre Réalité par la Pensée Stratégique",
+    "date": "2026-11-26T09:15:26.321175",
+    "duration_sec": 1140.82,
+    "duration_min": 19.01,
+    "video_file": "podcast_ep42_20261126_085823.mp4",
+    "platform": "Facebook, YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
