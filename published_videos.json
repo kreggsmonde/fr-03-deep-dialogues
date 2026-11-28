@@ -385,5 +385,14 @@
     "duration_min": 18.29,
     "video_file": "podcast_ep43_20261127_091057.mp4",
     "platform": "Facebook"
+  },
+  {
+    "episode": 44,
+    "topic": "L'Art de Cultiver la Discipline Intérieure : Dompter l'Impulsion pour une Vie Maîtrisée",
+    "date": "2026-11-28T08:42:46.375885",
+    "duration_sec": 1227.12,
+    "duration_min": 20.45,
+    "video_file": "podcast_ep44_20261128_083135.mp4",
+    "platform": "None"
   }
 ]
