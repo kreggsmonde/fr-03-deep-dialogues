@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.34,
     "video_file": "podcast_ep45_20261129_080118.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 46,
+    "topic": "Le Fil d'Ariane de la Décision : Tracer sa Voie dans le Labyrinthe des Choix",
+    "date": "2026-11-30T09:26:53.780060",
+    "duration_sec": 1138.87,
+    "duration_min": 18.98,
+    "video_file": "podcast_ep46_20261130_090932.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
