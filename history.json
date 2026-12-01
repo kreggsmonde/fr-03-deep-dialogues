@@ -412,5 +412,14 @@
     "duration_min": 18.98,
     "video_file": "podcast_ep46_20261130_090932.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "L'Art de la Pensée Contrefactuelle : Apprendre du Non-Vécu pour Mieux Vivre",
+    "date": "2026-12-01T17:02:11.935663",
+    "duration_sec": 1132.06,
+    "duration_min": 18.87,
+    "video_file": "podcast_ep47_20261201_164505.mp4",
+    "platform": "YouTube"
   }
 ]
