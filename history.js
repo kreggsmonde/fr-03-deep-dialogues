@@ -431,6 +431,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.16,
     "video_file": "podcast_ep48_20261202_221032.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "Why We Make Irrational Decisions",
+    "date": "2026-12-04T02:19:10.125978",
+    "duration_sec": 1445.16,
+    "duration_min": 24.09,
+    "video_file": "podcast_ep49_20261204_015944.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
