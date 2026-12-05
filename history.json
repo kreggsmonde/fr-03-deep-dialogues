@@ -439,5 +439,14 @@
     "duration_min": 24.09,
     "video_file": "podcast_ep49_20261204_015944.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "L'Équilibre Subtil : Comment Harmoniser les Opposés en Soi pour une Vie Authentique",
+    "date": "2026-12-05T08:51:49.136485",
+    "duration_sec": 1249.17,
+    "duration_min": 20.82,
+    "video_file": "podcast_ep50_20261205_083313.mp4",
+    "platform": "None"
   }
 ]
