@@ -449,6 +449,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.82,
     "video_file": "podcast_ep50_20261205_083313.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "L'Art de la Persuasion Silencieuse : Influencer le Monde Sans Dire un Mot",
+    "date": "2026-12-06T08:35:45.844110",
+    "duration_sec": 1242.43,
+    "duration_min": 20.71,
+    "video_file": "podcast_ep51_20261206_081950.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
