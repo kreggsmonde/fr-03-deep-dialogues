@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.71,
     "video_file": "podcast_ep51_20261206_081950.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 52,
+    "topic": "L'Art de la Perspicacité Temporelle : Naviguer le Passé, le Présent et l'Avenir pour une Sagesse Durable",
+    "date": "2026-12-07T09:28:08.767835",
+    "duration_sec": 1328.4,
+    "duration_min": 22.14,
+    "video_file": "podcast_ep52_20261207_090748.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
