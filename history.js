@@ -467,6 +467,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.14,
     "video_file": "podcast_ep52_20261207_090748.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 53,
+    "topic": "Le Réveil de l'Intuition : Comment Débloquer votre Boussole Intérieure",
+    "date": "2026-12-08T11:42:57.987805",
+    "duration_sec": 1182.02,
+    "duration_min": 19.7,
+    "video_file": "podcast_ep53_20261208_112421.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
