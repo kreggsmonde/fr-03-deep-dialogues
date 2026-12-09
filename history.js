@@ -476,6 +476,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.7,
     "video_file": "podcast_ep53_20261208_112421.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 54,
+    "topic": "La Fabrique des Croyances : Comment Déconstruire vos Prisons Mentales",
+    "date": "2026-12-09T12:17:29.503912",
+    "duration_sec": 1249.78,
+    "duration_min": 20.83,
+    "video_file": "podcast_ep54_20261209_120514.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
