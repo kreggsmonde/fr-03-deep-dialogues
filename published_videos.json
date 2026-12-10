@@ -484,5 +484,14 @@
     "duration_min": 20.83,
     "video_file": "podcast_ep54_20261209_120514.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "L'Art de la Neutralité Émotionnelle : Cultiver la Sérénité face à l'Agitation Intérieure",
+    "date": "2026-12-10T15:11:55.022449",
+    "duration_sec": 1207.75,
+    "duration_min": 20.13,
+    "video_file": "podcast_ep55_20261210_145407.mp4",
+    "platform": "YouTube"
   }
 ]
