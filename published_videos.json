@@ -493,5 +493,14 @@
     "duration_min": 20.13,
     "video_file": "podcast_ep55_20261210_145407.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 56,
+    "topic": "L'Art de la Sérénité Paradoxale : Trouver la Paix dans la Contradiction",
+    "date": "2026-12-11T16:14:09.205766",
+    "duration_sec": 1195.17,
+    "duration_min": 19.92,
+    "video_file": "podcast_ep56_20261211_155343.mp4",
+    "platform": "None"
   }
 ]
