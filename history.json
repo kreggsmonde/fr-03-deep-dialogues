@@ -502,5 +502,14 @@
     "duration_min": 19.92,
     "video_file": "podcast_ep56_20261211_155343.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "L'Art de la Relecture : Décrypter les Échos du Passé Pour Sculpter l'Avenir",
+    "date": "2026-12-12T15:21:57.614579",
+    "duration_sec": 1138.49,
+    "duration_min": 18.97,
+    "video_file": "podcast_ep57_20261212_150847.mp4",
+    "platform": "None"
   }
 ]
