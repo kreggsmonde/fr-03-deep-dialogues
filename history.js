@@ -512,6 +512,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.97,
     "video_file": "podcast_ep57_20261212_150847.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 58,
+    "topic": "L'Art de la Résilience Créative : Transformer les Obstacles en Tremplins d'Innovation",
+    "date": "2026-12-13T14:14:04.942060",
+    "duration_sec": 1202.09,
+    "duration_min": 20.03,
+    "video_file": "podcast_ep58_20261213_135646.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
