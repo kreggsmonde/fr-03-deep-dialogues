@@ -520,5 +520,14 @@
     "duration_min": 20.03,
     "video_file": "podcast_ep58_20261213_135646.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 59,
+    "topic": "L'Art de la Pensée Distanciée : Observer ses Émotions Sans Se Laisser Submerger",
+    "date": "2026-12-14T15:09:46.387707",
+    "duration_sec": 1135.8,
+    "duration_min": 18.93,
+    "video_file": "podcast_ep59_20261214_145823.mp4",
+    "platform": "None"
   }
 ]
