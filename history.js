@@ -530,6 +530,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.93,
     "video_file": "podcast_ep59_20261214_145823.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 60,
+    "topic": "L'Art de la Clarté Mentale : Démêler le Chaos pour une Vision Affûtée",
+    "date": "2026-12-15T20:09:25.368497",
+    "duration_sec": 1236.96,
+    "duration_min": 20.62,
+    "video_file": "podcast_ep60_20261215_195330.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
