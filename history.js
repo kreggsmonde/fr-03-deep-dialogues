@@ -539,6 +539,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.62,
     "video_file": "podcast_ep60_20261215_195330.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 61,
+    "topic": "L'Architecture de l'Attention : Comment Structurer Votre Esprit Pour une Maîtrise Absolue",
+    "date": "2026-12-16T12:11:57.068063",
+    "duration_sec": 1158.41,
+    "duration_min": 19.31,
+    "video_file": "podcast_ep61_20261216_115741.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
