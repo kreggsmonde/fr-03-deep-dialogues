@@ -548,6 +548,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.31,
     "video_file": "podcast_ep61_20261216_115741.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "L'Art de la Résonance Authentique : Accorder Votre Voix Intérieure au Monde Extérieur",
+    "date": "2026-12-17T06:59:41.047755",
+    "duration_sec": 1230.38,
+    "duration_min": 20.51,
+    "video_file": "podcast_ep62_20261217_064401.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
