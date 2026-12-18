@@ -556,5 +556,14 @@
     "duration_min": 20.51,
     "video_file": "podcast_ep62_20261217_064401.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 63,
+    "topic": "L'Art de la Prudence Éclairée : Naviguer l'Incertitude avec Sagesse et Discernement",
+    "date": "2026-12-18T06:13:06.857234",
+    "duration_sec": 1139.88,
+    "duration_min": 19.0,
+    "video_file": "podcast_ep63_20261218_055856.mp4",
+    "platform": "None"
   }
 ]
