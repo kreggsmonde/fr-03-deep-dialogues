@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.0,
     "video_file": "podcast_ep63_20261218_055856.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "L'Art de la Pensée Dialectique : Maîtriser les Paradoxes pour une Vision Plus Riche",
+    "date": "2026-12-19T06:05:21.097884",
+    "duration_sec": 1129.44,
+    "duration_min": 18.82,
+    "video_file": "podcast_ep64_20261219_054817.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
