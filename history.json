@@ -574,5 +574,14 @@
     "duration_min": 18.82,
     "video_file": "podcast_ep64_20261219_054817.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "The Art of Meaningful Conversation",
+    "date": "2026-12-20T06:06:21.871042",
+    "duration_sec": 1445.18,
+    "duration_min": 24.09,
+    "video_file": "podcast_ep65_20261220_054510.mp4",
+    "platform": "YouTube"
   }
 ]
