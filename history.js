@@ -584,6 +584,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.09,
     "video_file": "podcast_ep65_20261220_054510.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 66,
+    "topic": "Books That Reshape How We Think",
+    "date": "2026-12-21T06:50:46.718497",
+    "duration_sec": 1444.97,
+    "duration_min": 24.08,
+    "video_file": "podcast_ep66_20261221_063140.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
