@@ -601,5 +601,14 @@
     "duration_min": 18.55,
     "video_file": "podcast_ep67_20261222_070731.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 68,
+    "topic": "La Cartographie des Désirs : Naviguer les Aspirations Profondes pour une Vie Substantielle",
+    "date": "2026-12-23T06:58:20.718903",
+    "duration_sec": 1305.45,
+    "duration_min": 21.76,
+    "video_file": "podcast_ep68_20261223_064100.mp4",
+    "platform": "None"
   }
 ]
