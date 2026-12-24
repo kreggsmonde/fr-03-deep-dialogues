@@ -610,5 +610,14 @@
     "duration_min": 21.76,
     "video_file": "podcast_ep68_20261223_064100.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "L'Art de Structurer sa Pensée : Bâtir des Architectures Mentales Solides",
+    "date": "2026-12-24T07:06:19.279141",
+    "duration_sec": 1188.82,
+    "duration_min": 19.81,
+    "video_file": "podcast_ep69_20261224_065157.mp4",
+    "platform": "YouTube"
   }
 ]
