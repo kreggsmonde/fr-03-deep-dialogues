@@ -619,5 +619,14 @@
     "duration_min": 19.81,
     "video_file": "podcast_ep69_20261224_065157.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 70,
+    "topic": "L'Art de Cultiver la Sagacité Sociale : Décrypter les Dynamiques Humaines et Naviguer les Interactions avec Grace",
+    "date": "2026-12-25T07:22:50.910095",
+    "duration_sec": 1265.11,
+    "duration_min": 21.09,
+    "video_file": "podcast_ep70_20261225_070846.mp4",
+    "platform": "None"
   }
 ]
