@@ -637,5 +637,14 @@
     "duration_min": 20.59,
     "video_file": "podcast_ep71_20261226_064933.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 72,
+    "topic": "L'Écho des Silences : Apprivoiser le Non-Dit pour une Compréhension Plus Profonde",
+    "date": "2026-12-27T06:58:59.369415",
+    "duration_sec": 1177.97,
+    "duration_min": 19.63,
+    "video_file": "podcast_ep72_20261227_064133.mp4",
+    "platform": "YouTube"
   }
 ]
