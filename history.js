@@ -647,6 +647,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.63,
     "video_file": "podcast_ep72_20261227_064133.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 73,
+    "topic": "L'Art de la Pensée Fluide : Comment Surmonter la Rigidité Mentale et Embrasser le Changement",
+    "date": "2026-12-28T07:45:39.335647",
+    "duration_sec": 1221.0,
+    "duration_min": 20.35,
+    "video_file": "podcast_ep73_20261228_073203.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
