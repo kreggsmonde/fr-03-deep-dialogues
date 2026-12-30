@@ -664,5 +664,14 @@
     "duration_min": 20.82,
     "video_file": "podcast_ep74_20261229_074655.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 75,
+    "topic": "L'Art de l'Analyse Rétrospective : Transformer les Souvenirs en Leçons Vivantes",
+    "date": "2026-12-30T07:39:15.760049",
+    "duration_sec": 1391.64,
+    "duration_min": 23.19,
+    "video_file": "podcast_ep75_20261230_072533.mp4",
+    "platform": "None"
   }
 ]
