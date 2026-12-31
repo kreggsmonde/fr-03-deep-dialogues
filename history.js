@@ -674,6 +674,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.19,
     "video_file": "podcast_ep75_20261230_072533.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "L'Art de la Décentration : Observer ses Pensées comme un Spectateur Sage",
+    "date": "2026-12-31T07:46:02.148669",
+    "duration_sec": 1288.87,
+    "duration_min": 21.48,
+    "video_file": "podcast_ep76_20261231_073017.mp4",
+    "platform": "YouTube"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
