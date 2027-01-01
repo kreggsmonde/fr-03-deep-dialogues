@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.48,
     "video_file": "podcast_ep76_20261231_073017.mp4",
     "platform": "YouTube"
+  },
+  {
+    "episode": 77,
+    "topic": "L'Art de la Modélisation Mentale : Construire des Représentations Utiles de la Réalité",
+    "date": "2027-01-01T07:56:30.842946",
+    "duration_sec": 1413.05,
+    "duration_min": 23.55,
+    "video_file": "podcast_ep77_20270101_074349.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
