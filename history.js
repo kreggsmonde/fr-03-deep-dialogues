@@ -692,6 +692,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.55,
     "video_file": "podcast_ep77_20270101_074349.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 78,
+    "topic": "L'Art de la Navigation Intentionnelle : Tracer sa Route à Travers le Chaos des Choix",
+    "date": "2027-01-02T07:35:53.523309",
+    "duration_sec": 1360.15,
+    "duration_min": 22.67,
+    "video_file": "podcast_ep78_20270102_071726.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
